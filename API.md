@@ -43,9 +43,7 @@
 | ---- | ---- | ---- | ---- |
 | シェフ検索 | GET | /api/chefs/search |
 | 話題のシェフ一覧 | GET | /api/featured-chefs | /api/chefs/featured でもいいかも |
-| シェフ詳細 | GET | /api/chefs/:id | シェフが投稿したレシピ一覧も含める？分ける？ |
-| シェフのリンク一覧 | GET | /api/chefs/:id/links |
-| シェフのレシピ一覧 | GET | /api/chefs/:id/recipe |
+| シェフ詳細 | GET | /api/chefs/:id | シェフが投稿したレシピ一覧、リンクも含める|
 
 ### 買い物リスト
 | 機能 | メソッド | URL | 備考 |
