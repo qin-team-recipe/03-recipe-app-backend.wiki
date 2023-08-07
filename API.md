@@ -23,6 +23,8 @@
 | レシピお気に入り登録 | POST | /api/favorite/recipes/:id |
 | レシピお気に入り解除 | DELETE | /api/favorite/recipes/:id |
 
+- シェフはフォローで
+
 ### レシピ
 | 機能 | メソッド | URL | 備考 |
 | ---- | ---- | ---- | ---- |
